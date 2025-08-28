@@ -1,0 +1,41 @@
+# 888666444_music_webside
+
+#### 介绍
+音乐网站框架，采用Python编写，音乐库更新需要手动update
+
+#### 软件架构
+软件架构说明
+需要安装python
+什么系统都行（也许）
+
+#### 安装教程
+python main.py
+在弹出的命令行里输入update
+自动制作html文件
+
+#### 使用说明
+先打开main.py
+命令：
+help：列出命令列表
+quit/exit 退出
+update：根据现有音乐库自动构建HTML文件
+newartist：添加作曲家
+newmusic：添加音乐
+getmusiclist：列出音乐及其作曲家
+
+#### 参与贡献
+
+1.  Fork 本仓库
+2.  新建 Feat_xxx 分支
+3.  提交代码
+4.  新建 Pull Request
+
+
+#### 特技
+
+1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
+2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
+3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
+4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
+5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
+6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
