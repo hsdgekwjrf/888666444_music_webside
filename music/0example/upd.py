@@ -1,8 +1,7 @@
 #encoding:utf-8
 import os
 import subprocess
-script_dir = os.path.dirname(os.path.abspath(__file__))
-os.chdir(script_dir)
+os.chdir(os.path.dirname(os.path.abspath(__file__))) #by robot
 head = '''
 <!DOCTYPE html>
 <html>
