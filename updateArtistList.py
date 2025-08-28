@@ -10,18 +10,6 @@ head = '''
 	<title>888666644's Music Webside</title>
 	<link rel="shortcut icon" href="pic.png" type="image/x-icon">
 </head>
-<script>
-	fetch('./artistlist.txt')
-		.then(response => {
-    	if (!response.ok) {
-      		throw new Error('idk error.i think it is file err.');
-    	}
-    		return response.text();
-  		})
-		.then(data =>{
-			document.getElementById('artist').textContent = data
-		})
-</script>
 <body style="background-image: linear-gradient(#c6bdff, #f2f0ff);font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;min-height: 1280px;">
 	<div style="text-align:center">
 		<b style="color: #FFFFF0;font-size: 35px;">888666644's Music Webside<br></b>
