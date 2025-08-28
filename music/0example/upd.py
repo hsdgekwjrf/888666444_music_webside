@@ -1,7 +1,8 @@
 #encoding:utf-8
 import os
 import subprocess
-os.chdir(os.path.dirname(os.path.abspath(__file__))) #by robot
+script_dir = os.path.dirname(os.path.abspath(__file__)) #by robot
+os.chdir(script_dir)
 head = '''
 <!DOCTYPE html>
 <html>
@@ -28,7 +29,11 @@ foot = '''
 '''
 file = open("index.html","w")
 file.write(head)
-lsdata = os.listdir("./music")
+lsdata=[]
+try:
+	lsdata = os.listdir("./music")
+except FileNotFoundError:
+	os.mkdir("./music")
 for data in lsdata:
 	musicpath = "./music/"+data+"/music.mp3"
 	print(musicpath)
