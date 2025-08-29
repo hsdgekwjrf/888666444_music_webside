@@ -5,13 +5,16 @@ while True:
     if cmd == "exit" or cmd == "quit":
         break
     elif cmd == "help":
-        print("exit, update ,newartist ,newmusic ,help ,getmusiclist")
+        print("exit, update ,newartist ,newmusic ,build ,help ,getmusiclist")
     elif cmd == "update":
         os.system("python ./updateArtistList.py")
     elif cmd=="newartist":
         os.system("python ./newArtist.py")
     elif cmd=="newmusic":
         os.system("python ./newMusic.py")
+    elif cmd=="build":
+        os.system("python ./build0example.py")
+        os.system("python ./updateArtistList.py")
     elif cmd=="getmusiclist":
         os.system("python ./getMusicList.py")
     elif cmd=="\n" or cmd=="":
