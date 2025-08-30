@@ -11,12 +11,12 @@
 #### 使用说明
   先打开main.py
   命令：
-  help：列出命令列表
-  quit/exit 退出
-  update：根据现有音乐库自动构建HTML文件
-  newartist：添加作曲家
-  newmusic：添加音乐
-  getmusiclist：列出音乐及其作曲家
+1.  help：列出命令列表
+2.  quit/exit 退出
+3.  update：根据现有音乐库自动构建HTML文件
+4.  newartist：添加作曲家
+5.  newmusic：添加音乐
+6.  getmusiclist：列出音乐及其作曲家
 
 #### 参与贡献
 
