@@ -17,6 +17,8 @@ while True:
         os.system("python ./updateArtistList.py")
     elif cmd=="getmusiclist":
         os.system("python ./getMusicList.py")
+    elif cmd=="updhtml":
+        os.system("python ./updhtml.py")
     elif cmd=="\n" or cmd=="":
         pass
     else:

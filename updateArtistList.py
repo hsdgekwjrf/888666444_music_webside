@@ -6,36 +6,54 @@ head = '''
 <html>
 
 <head>
-	<meta charset="utf-8" />
-	<title>888666644's Music Webside</title>
-	<link rel="shortcut icon" href="pic.png" type="image/x-icon">
+    <title>888666444's Music Webside</title>
 </head>
-<body style="background-image: linear-gradient(#c6bdff, #f2f0ff);font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;min-height: 1280px;">
-	<div style="text-align:center">
-		<b style="color: #FFFFF0;font-size: 35px;">888666644's Music Webside<br></b>
-	</div>
-	<div style="background-color:#FFFFFF;width: 1200px;margin:auto;border-radius: 25px;">
-		<br>
-		<h2>Artist List:</h2>
-		<hr>
+
+<body style="margin: 0;padding: 0;font-family: 'Courier New', Courier, monospace;">
+    <div style="height: 60px;padding: 15px;">
+        <div style="float:left"><img src="./index.png" style="width: 100px;"></div>
+        <div style="float:right">
+            <p style="color:gray;font-size: small;">888666444's Music Website</p>
+        </div>
+    </div>
+    <hr>
+    <p>Artist List:</p>
+    <div style="padding: 15px;min-height: 1200px;">
+        <div style="display:flex;flex-wrap: wrap;">
 '''
 foot = '''
-		<hr>
-		<div style="width: 1200px;text-align:center">
-			<p>No More!</p>
 		</div>
-	</div>
+    </div>
+    <div>
+        <footer
+            style="background-color:#646464;text-align: center;height: 100px;margin-top: 62px;padding:20px;bottom:0;position: relative">
+            <p style="color:white">888666444's Music Website</p>
+        </footer>
+    </div>
+</body>
+
+</html>
 '''
 file = open("index.html","w")
 file.write(head)
 lsdata = os.listdir("./music")
+tmp = 0
 for data in lsdata:
-	print(data)
-	_str = "<h3><a href=\"./music/"+data+"/index.html\">"+data+"</a></h3><br>"
-	updcmd = "python \"music/"+data+"/upd.py\""
-	print(updcmd)
-	os.system(updcmd)
-	file.write(_str)
+    print(data)
+    path = "./music/"+data+"/index.html"
+    _str = '''
+    <div style="height: 70px;width: 32%">
+                <div style="float:left;width:100%;height:70px;text-align:center;display: table-cell;vertical-align: middle;background-color: #e2e2e2;">
+                    <a href="'''+path+'''" style="color: black;text-decoration:none"><h3 >'''+data+'''</h3></a>
+                </div>
+            </div>
+            <p style="background-color: white;color:white;">|</p>
+    '''
+    updcmd = "python \"music/"+data+"/upd.py\""
+    print(updcmd)
+    os.system(updcmd)
+    if data != "0example":
+        file.write(_str)
 file.write(foot)
 file.close()
 print("Program ended")
