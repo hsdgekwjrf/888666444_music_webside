@@ -18,13 +18,32 @@
 5.  newmusic：添加音乐
 6.  getmusiclist：列出音乐及其作曲家
 
+#### 构建完的目录：
+```
+│   build0example.py
+│   getMusicList.py
+│   index.html
+│   main.py
+│   newArtist.py
+│   newMusic.py
+│   upd.py
+│   updateArtistList.py
+│   updhtml.py
+│
+└───music
+    └───0example
+        │   index.html
+        │   upd.py
+        │
+        └───music
+```
+
 #### 参与贡献
 
 1.  Fork 本仓库
 2.  新建 Feat_xxx 分支
 3.  提交代码
 4.  新建 Pull Request
-
 
 #### 特技
 
