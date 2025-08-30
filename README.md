@@ -17,6 +17,8 @@
 4.  newartist：添加作曲家
 5.  newmusic：添加音乐
 6.  getmusiclist：列出音乐及其作曲家
+7.  build：一键构建
+8.  updhtml：更新upd.py文件到所有目录
 
 #### 构建完的目录：
 ```
