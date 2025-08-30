@@ -4,15 +4,10 @@
   音乐网站框架，采用Python编写，音乐库更新需要手动update
 
 #### 软件架构
-  软件架构说明
-  需要安装python
-  什么系统都行（也许）
+  需要安装python，什么系统都行（也许）
 
 #### 安装教程
-  python main.py
-  在弹出的命令行里输入build
-  自动制作html文件
-
+  运行 python main.py ，在弹出的命令行里输入build，会自动制作html文件，最好在根目录放一个index.png
 #### 使用说明
   先打开main.py
   命令：
